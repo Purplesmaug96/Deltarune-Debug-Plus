@@ -27,7 +27,7 @@ function scr_84_debug(arg0)
         global.chemg_font_test = false
         
         var parent = ds_list_create()
-        show_debug_message("init debug")
+        debug_message("init debug")
         var group = ds_list_create()
         scr_84_add_menu_item(parent, "[group]", group, "Money")
         scr_84_push(parent)
@@ -933,7 +933,7 @@ function scr_84_debug(arg0)
         scr_84_add_menu_item(parent, {
             action: function()
             {
-                show_debug_message("restart room")
+                debug_message("restart room")
                 room_restart()
                 global.chemg_menu_depth = 0
             }
@@ -942,7 +942,7 @@ function scr_84_debug(arg0)
             action: function()
             {
                 var type = scr_84_lang_load()
-                show_debug_message("loaded " + type + " lang file")
+                debug_message("loaded " + type + " lang file")
                 show_message("loaded " + type + " lang file")
                 global.chemg_menu_depth = 0
             }
@@ -1659,7 +1659,7 @@ function scr_84_debug(arg0)
                 {
                     global.darkzone = 1
                     global.start_in_platmode = 1
-                    show_debug_message("room_goto: " + choice_name)
+                    debug_message("room_goto: " + choice_name)
                     room_goto(choice_data)
                     global.chemg_menu_depth = 0
                 }
@@ -1670,7 +1670,7 @@ function scr_84_debug(arg0)
                 }
                 else if (choice == "[lang]")
                 {
-                    show_debug_message("switch lang: " + choice_data)
+                    debug_message("switch lang: " + choice_data)
                     if (ossafe_file_exists("true_config.ini"))
                     {
                         ossafe_ini_open("true_config.ini")
@@ -2790,7 +2790,7 @@ function scr_84_debug(arg0)
                 }
                 else
                 {
-                    show_debug_message("unknown menu cmd:" + choice)
+                    debug_message("unknown menu cmd:" + choice)
                 }
             }
         }

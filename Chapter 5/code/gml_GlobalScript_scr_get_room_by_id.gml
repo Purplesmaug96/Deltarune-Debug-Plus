@@ -20,7 +20,7 @@ function scr_get_room_by_id(arg0)
 		}
 	}
 	if (room_index == 0)
-		show_debug_message("*** ERROR: could not find room with id " + string(room_id))
+		debug_message("*** ERROR: could not find room with id " + string(room_id))
 	return room_index;
 }
 function scr_get_id_by_room_index(arg0)
@@ -37,7 +37,7 @@ function scr_get_id_by_room_index(arg0)
 		}
 	}
 	if (room_id == room_gms_debug_failsafe)
-		show_debug_message("*** ERROR: could not find room with index " + string(room_index))
+		debug_message("*** ERROR: could not find room with index " + string(room_index))
 	return room_id;
 }
 function scr_room(arg0, arg1) constructor
@@ -45,7 +45,7 @@ function scr_room(arg0, arg1) constructor
 	room_index = arg0
 	room_id = arg1
 	if (room_index == room_dw_garden_aquahole)
-		show_debug_message(string(room_dw_garden_aquahole) + " " + string(room_id))
+		debug_message(string(room_dw_garden_aquahole) + " " + string(room_id))
 }
 function scr_get_room_list()
 {

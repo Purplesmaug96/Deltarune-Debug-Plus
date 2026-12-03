@@ -1,6 +1,6 @@
 function scr_debug_print(arg0)
 {
-	if (!scr_debug() || !global.chemg_debug_messages)
+	if (!scr_debug() || /* TODO: Figure out what calls this before init and make it normal show_debug_message so we dont need this */ !variable_global_exists("chemg_debug_messages") || !global.chemg_debug_messages)
         exit
     if (!instance_exists(obj_debug_gui))
     {
