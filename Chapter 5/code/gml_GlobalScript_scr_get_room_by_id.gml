@@ -19,8 +19,9 @@ function scr_get_room_by_id(arg0)
 			break
 		}
 	}
-	if (room_index == 0)
-		debug_message("*** ERROR: could not find room with id " + string(room_id))
+	// This is really annoying
+	// if (room_index == 0)
+	// 	debug_message("*** ERROR: could not find room with id " + string(room_id))
 	return room_index;
 }
 function scr_get_id_by_room_index(arg0)
@@ -36,8 +37,8 @@ function scr_get_id_by_room_index(arg0)
 			break
 		}
 	}
-	if (room_id == room_gms_debug_failsafe)
-		debug_message("*** ERROR: could not find room with index " + string(room_index))
+	// if (room_id == room_gms_debug_failsafe)
+	// 	debug_message("*** ERROR: could not find room with index " + string(room_index))
 	return room_id;
 }
 function scr_room(arg0, arg1) constructor
